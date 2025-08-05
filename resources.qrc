@@ -1,0 +1,15 @@
+<RCC>
+  <qresource prefix="Icons">
+    <file>Icons/face recognition.png</file>
+    <file>Icons/image (1).png</file>
+    <file>Icons/image.png</file>
+    <file>Icons/Full Logo.png</file>
+    <file>Icons/image 6.png</file>
+    <file>Icons/icons8-attendance-50.png</file>
+    <file>Icons/icons8-dashboard-layout-50.png</file>
+    <file>Icons/icons8-employees-50.png</file>
+    <file>Icons/icons8-notification-50.png</file>
+    <file>Icons/icons8-sign-out-50.png</file>
+    <file>Icons/Logo Mark 1.png</file>
+  </qresource>
+</RCC>
